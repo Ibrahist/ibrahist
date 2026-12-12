@@ -32,16 +32,3 @@ My interests include:
 | Mobile Development | Android applications and media experiences |
 | Geospatial Technology | Mapping, spatial data, and geographic applications |
 | Developer Tools | Utilities, automation, and productivity tools |
-
-## 🌱 Current Focus
-
-- Building reliable and useful open-source software.
-- Exploring systems programming and Rust.
-- Improving desktop and cross-platform applications.
-- Exploring geospatial data and mapping technologies.
-- Learning more about software architecture and engineering practices.
-
-
-
-
-
