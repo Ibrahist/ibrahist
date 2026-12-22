@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=ibrahist&theme=github-dark&short_numbers=true&card_width=600&card_height=180" alt="GitHub Streak" /></a>
+<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=ibrahist&theme=dark&border_radius=0&short_numbers=true&card_width=600" alt="GitHub Streak" /></a>
 </p>
 
 
